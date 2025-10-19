@@ -1,0 +1,76 @@
+/* Write your CSS code here. */
+.app-bg {
+  background-color: #ffeeee;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.feedback-question {
+  font-family: Roboto;
+  font-size: 20px;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.emojis-list {
+  display: flex;
+  justify-content: space-around;
+  padding: 0;
+  list-style-type: none;
+}
+
+.emoji-btn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+}
+
+.emoji {
+  width: 50px;
+  height: 50px;
+}
+
+.emoji-name {
+  font-family: Roboto;
+  font-size: 14px;
+  color: #1e293b;
+  margin-top: 8px;
+}
+
+.thankyou-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.love-emoji {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 20px;
+}
+
+.thankyou-heading {
+  font-family: Roboto;
+  font-size: 22px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.thankyou-description {
+  font-family: Roboto;
+  font-size: 16px;
+  color: #1e293b;
+  max-width: 400px;
+}
